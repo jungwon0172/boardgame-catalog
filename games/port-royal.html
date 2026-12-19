@@ -23,156 +23,110 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){var c=null;try{c=localStorage.getItem('hpdConsent');}catch(e){}
+var g=c==='granted'?'granted':'denied';
+gtag('consent','default',{ad_storage:g,ad_user_data:g,ad_personalization:g,analytics_storage:g,wait_for_update:500});
+if(g==='denied'){(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;}})();
+</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
-<style>
-:root{
-  --felt:#16302A; --felt-deep:#0E211D; --paper:#F1E9D8; --paper-dim:#E4DAC3;
-  --ink:#241C15; --ink-soft:#4B4033; --brass:#C9973F; --brass-bright:#E0B25E;
-  --line:rgba(36,28,21,0.14); --line-on-felt:rgba(241,233,216,0.16);
-}
-*{box-sizing:border-box;}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;}
-h1,h2,h3{font-family:'Fraunces',serif;font-weight:700;letter-spacing:-0.01em;}
-a{color:var(--felt);}
-.mono{font-family:'IBM Plex Mono',monospace;}
-header{position:sticky;top:0;z-index:50;background:var(--felt);color:var(--paper);border-bottom:1px solid var(--line-on-felt);}
-.header-inner{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px 28px;}
-.logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:900;font-size:20px;text-decoration:none;color:var(--paper);}
-.logo-mark{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,var(--brass),#2F6F62);flex:none;}
-nav{display:flex;gap:20px;font-size:13.5px;font-weight:500;}
-nav a{text-decoration:none;color:var(--paper);opacity:0.82;}
-nav a:hover{opacity:1;}
-main{max-width:820px;margin:0 auto;padding:0 28px 80px;}
-.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);padding:20px 0 0;}
-.breadcrumb a{color:var(--ink-soft);text-decoration:underline;}
-.gh{
-  margin-top:18px;border-radius:16px;overflow:hidden;position:relative;
-  aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;
-}
-.gh img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;}
-.gh .cat-chip{z-index:3;}
-.gh .initial{position:absolute;left:20px;bottom:-6px;font-family:'Fraunces',serif;font-weight:900;font-size:120px;color:rgba(255,255,255,0.14);line-height:1;}
-.gh svg.icon{width:80px;height:80px;position:relative;z-index:1;}
-.gh .cat-chip{position:absolute;top:16px;left:16px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;background:rgba(0,0,0,0.28);color:#fff;padding:4px 10px;border-radius:999px;}
-.photo-credit{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--ink-soft);opacity:0.6;margin:6px 0 0;text-align:right;}
-.title-block{padding:22px 0 6px;}
-.title-block .ko{font-size:clamp(26px,4vw,36px);margin:0 0 4px;}
-.title-block .en{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--ink-soft);}
-.stat-row{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--ink-soft);}
-.stat-row span{border:1px solid var(--line);border-radius:6px;padding:5px 11px;background:#fff;}
-.rating-badge{display:inline-flex;align-items:center;gap:5px;font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;background:var(--paper-dim);border-radius:6px;padding:5px 11px;}
-.rating-badge svg{width:12px;height:12px;fill:var(--brass);}
-section.block{margin:30px 0;}
-section.block h2{font-size:18px;margin:0 0 12px;}
-section.block p{font-size:14.5px;line-height:1.85;color:var(--ink-soft);}
-.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
-.fit-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:13.5px;line-height:1.7;color:var(--ink-soft);}
-.fit-box.good{border-left:4px solid var(--felt);}
-.fit-box.bad{border-left:4px solid #B23A6B;}
-.fit-box b{color:var(--ink);display:block;margin-bottom:6px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;}
-.buy-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;}
-.buy-note{font-size:13px;line-height:1.75;color:var(--ink-soft);margin:0 0 16px;}
-.buy-links{display:flex;gap:10px;flex-wrap:wrap;}
-.buy-links a{
-  font-family:'IBM Plex Mono',monospace;font-size:13px;text-decoration:none;
-  background:var(--felt);color:var(--paper);padding:10px 18px;border-radius:999px;
-  transition:background .15s;
-}
-.buy-links a:hover{background:var(--brass);color:var(--felt-deep);}
-.similar{display:flex;gap:12px;flex-wrap:wrap;}
-.similar a{
-  font-family:'IBM Plex Mono',monospace;font-size:12px;text-decoration:none;color:var(--ink);
-  background:var(--paper-dim);padding:8px 14px;border-radius:999px;
-}
-.updated{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);margin:6px 0 0;}
-.tldr{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brass);border-radius:12px;padding:16px 20px;margin:18px 0 6px;font-size:14.5px;line-height:1.85;color:var(--ink);}
-.tldr b{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;color:var(--ink-soft);display:block;margin-bottom:4px;}
-.faq h3{font-family:'Fraunces',serif;font-size:15px;margin:20px 0 4px;color:var(--ink);}
-.faq p{margin:0;}
-.stat-row span a{color:inherit;text-decoration:none;}
-.stat-row span a:hover{text-decoration:underline;}
-footer{background:var(--felt-deep);color:var(--paper-dim);padding:24px 28px 32px;text-align:center;font-size:12.5px;font-family:'IBM Plex Mono',monospace;border-top:1px solid var(--line-on-felt);margin-top:40px;}
-footer a{color:var(--paper-dim);text-decoration:underline;}
-@media (max-width:640px){ nav a:nth-child(-n+2){display:none;} .fit-grid{grid-template-columns:1fr;} .gh .initial{font-size:80px;} }
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "포트 로얄 리뷰 · 구매 정보", "description": "포트 로얄(Port Royal) 상세 리뷰, 2-5인 · 20-50분 · 난이도 하, 구매 가능한 곳까지 한번에 확인하세요.", "inLanguage": "ko", "dateModified": "2026-11-13", "isPartOf": {"@type": "WebSite", "name": "한 판 더", "url": "https://boardgame-catalog-bice.vercel.app/"}, "about": {"@type": "Game", "name": "포트 로얄", "alternateName": "Port Royal", "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 5}, "genre": ["가족", "카드게임"]}, "url": "https://boardgame-catalog-bice.vercel.app/games/port-royal.html"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "포트 로얄은 몇 명이서 할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "권장 인원은 2-5인입니다."}}, {"@type": "Question", "name": "포트 로얄은 플레이 시간이 얼마나 걸리나요?", "acceptedAnswer": {"@type": "Answer", "text": "평균 20-50분 정도 걸립니다. 처음 하는 판은 규칙 설명 때문에 더 길어질 수 있습니다."}}, {"@type": "Question", "name": "포트 로얄은 얼마나 어려운가요?", "acceptedAnswer": {"@type": "Answer", "text": "이 사이트 기준 난이도는 '하'입니다. 처음 해보는 사람도 규칙 설명 몇 분이면 바로 시작할 수 있는 수준입니다."}}, {"@type": "Question", "name": "포트 로얄과 비슷한 게임은 뭐가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "같은 카테고리에서는 카탄, 카르카손, 티켓 투 라이드, 스플렌더를 함께 비교해볼 수 있습니다."}}, {"@type": "Question", "name": "포트 로얄은 어디서 살 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "스테디셀러급 유통망을 가진 게임은 온라인몰과 보드게임 전문매장에서 정가로 구매할 수 있는 경우가 많습니다. 다만 정확한 재고 상황은 판매처마다 달라 위 구매 정보의 링크에서 실시간으로 확인하는 걸 추천합니다."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://boardgame-catalog-bice.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "가족 보드게임", "item": "https://boardgame-catalog-bice.vercel.app/list/family.html"}, {"@type": "ListItem", "position": 3, "name": "포트 로얄", "item": "https://boardgame-catalog-bice.vercel.app/games/port-royal.html"}]}]}</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "포트 로얄 리뷰 · 인원 시간 난이도 · 구매처 | 한 판 더", "description": "포트 로얄(Port Royal) 상세 리뷰, 2-5인 · 20-50분 · 난이도 하, 구매 가능한 곳까지 한번에 확인하세요.", "inLanguage": "ko", "dateModified": "2026-12-19", "isPartOf": {"@type": "WebSite", "name": "한 판 더", "url": "https://boardgame-catalog-bice.vercel.app/"}, "about": {"@type": "Game", "name": "포트 로얄", "alternateName": "Port Royal", "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 5}, "genre": ["가족", "카드게임"]}, "url": "https://boardgame-catalog-bice.vercel.app/games/port-royal.html"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "몇 분이면 끝나나요?", "acceptedAnswer": {"@type": "Answer", "text": "20~40분이면 충분히 끝납니다."}}, {"@type": "Question", "name": "작은 박스인가요?", "acceptedAnswer": {"@type": "Answer", "text": "카드만 들어 있어 휴대하기 좋습니다."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://boardgame-catalog-bice.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "가족 보드게임", "item": "https://boardgame-catalog-bice.vercel.app/list/family.html"}, {"@type": "ListItem", "position": 3, "name": "포트 로얄", "item": "https://boardgame-catalog-bice.vercel.app/games/port-royal.html"}]}]}</script>
 </head>
-<body>
-<header>
+<body><header>
   <div class="header-inner">
     <a class="logo" href="../index.html"><span class="logo-mark"></span>한 판 더</a>
     <nav>
-      <a href="../list/family.html">가족 보드게임</a>
-      <a href="../index.html#ranking">세계 순위</a>
+      <a href="../index.html#catalog">카탈로그</a>
+      <a href="../index.html#picker">오늘 뭐 하지</a>
+      <a href="../tools/index.html">도구</a>
+      <a href="../my.html">내 컬렉션</a>
       <a href="../about.html">소개</a>
-      <a href="../contact.html">문의</a>
     </nav>
   </div>
-</header>
-<main>
-  <p class="breadcrumb"><a href="../index.html">홈</a> / <a href="../index.html#catalog">카탈로그</a> / 포트 로얄</p>
-
-  <div class="gh" style="background:linear-gradient(150deg, #C4623A, #8F4527);">
-    <img class="photo" src="../images/games/port-royal.jpg" alt="" onerror="this.remove()">
+</header><main>
+  <p class="breadcrumb"><a href="../index.html">홈</a> / <a href="../list/family.html">가족 보드게임</a> / 포트 로얄</p>
+  <div class="gh" style="background:linear-gradient(150deg, #C4623A, #8F4527);color:#C4623A">
     <span class="cat-chip">가족</span>
     <span class="initial">포</span>
-    <svg class="icon" viewBox="0 0 100 100" style="color:#C4623A"><rect x="30" y="30" width="40" height="40" rx="9" fill="#fff" opacity="0.92"/><circle cx="41" cy="41" r="4.5" fill="currentColor"/><circle cx="59" cy="41" r="4.5" fill="currentColor"/><circle cx="41" cy="59" r="4.5" fill="currentColor"/><circle cx="59" cy="59" r="4.5" fill="currentColor"/></svg>
+    <svg class="icon" viewBox="0 0 100 100"><rect x="30" y="30" width="40" height="40" rx="9" fill="#fff" opacity="0.92"/><circle cx="41" cy="41" r="4.5" fill="currentColor"/><circle cx="59" cy="41" r="4.5" fill="currentColor"/><circle cx="41" cy="59" r="4.5" fill="currentColor"/><circle cx="59" cy="59" r="4.5" fill="currentColor"/></svg>
   </div>
-
   <div class="title-block">
     <h1 class="ko">포트 로얄</h1>
     <div class="en mono">Port Royal</div>
-    <p class="updated">최종 수정: 2026-11-13</p>
+    <p class="updated">최종 수정: 2026-12-19</p>
   </div>
-
-  <div class="stat-row">
-    <span>2-5인</span><span>20-50분</span><span>난이도 하</span><span class="mono" style="font-size:11px;color:var(--ink-soft);">평점 미확인</span>
-  </div>
+  <div class="stat-row"><span>2-5인</span><span>20-50분</span><span>난이도 하</span><span class="unrated">평점 확인 중</span></div>
   <div class="stat-row"><span><a href="../list/family.html">가족</a></span><span><a href="../list/card-game.html">카드게임</a></span></div>
+  <div class="btn-row"><button type="button" class="btn ghost small" data-col="owned" data-slug="port-royal">갖고 있어요</button><button type="button" class="btn ghost small" data-col="wish" data-slug="port-royal">♡ 위시리스트</button><a class="btn ghost small" href="../compare.html?a=port-royal">다른 게임과 비교</a></div>
 
-  <div class="tldr"><b>한 줄 요약</b>포트 로얄은 2-5인 기준, 평균 플레이 시간 20-50분, 난이도 하의 가족·카드게임입니다. 카리브해 무역선을 운영하는 푸시유어럭 카드게임입니다.</div>
+  <div class="tldr"><b>한 줄 요약</b>카리브해 무역선을 운영하는 푸시유어럭 카드게임입니다.</div>
+
 
   <section class="block">
     <h2>포트 로얄은 어떤 게임인가요?</h2>
-    <p>카리브해 무역선을 운영하는 푸시유어럭 카드게임입니다.</p>
+    <p>포트 로얄은 카리브해 항구에서 배와 인물 카드를 고르는 푸시유어럭 카드 게임입니다. 덱에서 카드를 한 장씩 뒤집어 항구에 늘어놓고, 언제 멈추고 카드를 가져갈지 정합니다. 같은 색 배가 두 번 나오면 항구가 망해 아무것도 못 가져가기 때문에 욕심과 멈춤 사이의 줄타기가 핵심입니다. 다른 사람도 항구에서 카드를 사 갈 수 있어 남이 뒤집은 카드에도 기회가 있습니다.</p>
+  </section>
+
+  <section class="block">
+    <h2>3분 규칙 요약</h2>
+    <div class="rules">
+      <div class="rule"><b>준비</b>카드를 섞어 덱을 만들고, 각자 동전 3개를 받습니다.</div>
+      <div class="rule"><b>내 차례</b>현재 플레이어가 카드를 한 장씩 뒤집다가 멈추고 1~3장을 가져가며, 다른 사람도 돈을 주고 1장씩 살 수 있습니다. 배는 돈이, 인물은 능력과 점수가 됩니다.</div>
+      <div class="rule"><b>게임 끝과 승리</b>누군가 12점에 도달하면 그 라운드를 마치고 가장 점수가 높은 사람이 이깁니다.</div>
+    </div>
+    <p class="rules-note">처음 설명할 때 쓰기 좋은 요약입니다. 세부 예외 규칙은 동봉된 룰북을 기준으로 확인해 주세요.</p>
+  </section>
+
+  <section class="block">
+    <h2>첫 판에서 알아두면 좋은 팁</h2>
+    <ol class="tips"><li>초반에는 상인 인물로 수입을 늘리는 것이 좋습니다.</li><li>원정 카드를 완수하면 큰 점수를 주니 필요한 인물 조합을 기억하세요.</li><li>같은 색 배가 이미 나와 있으면 멈추는 것이 안전합니다.</li><li>세금 카드가 나오면 동전이 12개 이상인 사람은 절반을 내야 하니, 동전을 너무 많이 쌓아 두지 말고 인물 카드로 바꾸는 편이 안전합니다. 해적 카드처럼 배를 물리칠 수 있는 인물이 있으면 같은 색 배가 나와도 항구가 망하지 않게 막을 수 있습니다.</li></ol>
+  </section>
+
+  <section class="block">
+    <h2>확장판과 다른 버전</h2>
+    <p>계약과 확장 미니 확장이 새로운 카드를 추가합니다.</p>
   </section>
 
   <section class="block">
     <h2>포트 로얄, 어떤 사람에게 맞나요?</h2>
     <div class="fit-grid">
-      <div class="fit-box good"><b>잘 맞는 분</b>보드게임을 처음 시작하거나 온 가족이 함께 즐길 거리를 찾는 분</div>
-      <div class="fit-box bad"><b>다른 게임이 더 나을 수도 있는 분</b>짧고 굵은 규칙보다 깊이 있는 전략을 원하는 분</div>
+      <div class="fit-box good"><b>잘 맞는 분</b>짧은 운빨 카드 게임을 원하는 2~5인</div>
+      <div class="fit-box bad"><b>다른 게임이 더 나을 수도 있는 분</b>운보다 실력이 중요한 게임을 원하는 분</div>
     </div>
+    <div class="chips"><span>#긴장</span><span>#웃음</span><span>#규칙 설명 10분 안팎</span></div>
   </section>
 
   <section class="block">
     <h2>포트 로얄은 어디서 살 수 있나요?</h2>
     <div class="buy-box">
       <p class="buy-note">스테디셀러급 유통망을 가진 게임은 온라인몰과 보드게임 전문매장에서 정가로 구매할 수 있는 경우가 많습니다. 다만 정확한 재고 상황은 판매처마다 달라 아래 링크에서 실시간으로 확인하는 걸 추천합니다.</p>
-      <div class="buy-links">
-        <a href="https://www.coupang.com/np/search?q=%ED%8F%AC%ED%8A%B8%20%EB%A1%9C%EC%96%84" target="_blank" rel="noopener noreferrer nofollow">쿠팡에서 찾아보기</a>
-        <a href="https://boardgamegeek.com/geeksearch.php?action=search&objecttype=boardgame&q=Port%20Royal" target="_blank" rel="noopener noreferrer nofollow">BGG에서 평점 보기</a>
-      </div>
+      <div class="buy-links"><a href="https://www.coupang.com/np/search?q=%ED%8F%AC%ED%8A%B8%20%EB%A1%9C%EC%96%84" target="_blank" rel="noopener noreferrer nofollow">쿠팡에서 찾아보기</a><a href="https://boardgamegeek.com/geeksearch.php?action=search&amp;objecttype=boardgame&amp;q=Port%20Royal" target="_blank" rel="noopener noreferrer nofollow">BGG에서 평점 보기</a></div>
     </div>
   </section>
-
-  <section class='block'><h2>포트 로얄과 비슷한 게임</h2><div class='similar'><a href="catan.html">카탄</a><a href="carcassonne.html">카르카손</a><a href="ticket-to-ride.html">티켓 투 라이드</a><a href="splendor.html">스플렌더</a></div></section>
-<section class="block faq">
+  <section class="block">
+    <h2>포트 로얄과 비슷한 게임</h2>
+    <table class="sim-table"><thead><tr><th>게임</th><th>인원 · 시간 · 난이도</th><th>포트 로얄 대비</th><th></th></tr></thead><tbody><tr><td><a href="catan.html">카탄</a></td><td>3-4인 · 60-90분 · 중하</td><td>더 길게 몰입해요, 더 깊이 있어요</td><td><a class="mono" style="font-weight:500;font-size:12px" href="../compare.html?a=port-royal&amp;b=catan">비교</a></td></tr><tr><td><a href="carcassonne.html">카르카손</a></td><td>2-5인 · 35-45분 · 하</td><td>비슷한 무게감이에요</td><td><a class="mono" style="font-weight:500;font-size:12px" href="../compare.html?a=port-royal&amp;b=carcassonne">비교</a></td></tr><tr><td><a href="ticket-to-ride.html">티켓 투 라이드</a></td><td>2-5인 · 30-60분 · 하</td><td>비슷한 무게감이에요</td><td><a class="mono" style="font-weight:500;font-size:12px" href="../compare.html?a=port-royal&amp;b=ticket-to-ride">비교</a></td></tr><tr><td><a href="splendor.html">스플렌더</a></td><td>2-4인 · 30분 · 하</td><td>비슷한 무게감이에요</td><td><a class="mono" style="font-weight:500;font-size:12px" href="../compare.html?a=port-royal&amp;b=splendor">비교</a></td></tr></tbody></table>
+  </section>
+  <section class="block faq">
     <h2>자주 묻는 질문</h2>
-    <h3>포트 로얄은 몇 명이서 할 수 있나요?</h3>
-    <p>권장 인원은 2-5인입니다.</p>
-    <h3>포트 로얄은 플레이 시간이 얼마나 걸리나요?</h3>
-    <p>평균 20-50분 정도 걸립니다. 처음 하는 판은 규칙 설명 때문에 더 길어질 수 있습니다.</p>
-    <h3>포트 로얄은 얼마나 어려운가요?</h3>
-    <p>이 사이트 기준 난이도는 '하'입니다. 처음 해보는 사람도 규칙 설명 몇 분이면 바로 시작할 수 있는 수준입니다.</p>
-    <h3>포트 로얄과 비슷한 게임은 뭐가 있나요?</h3>
-    <p>같은 카테고리에서는 카탄, 카르카손, 티켓 투 라이드, 스플렌더를 함께 비교해볼 수 있습니다.</p>
-    <h3>포트 로얄은 어디서 살 수 있나요?</h3>
-    <p>스테디셀러급 유통망을 가진 게임은 온라인몰과 보드게임 전문매장에서 정가로 구매할 수 있는 경우가 많습니다. 다만 정확한 재고 상황은 판매처마다 달라 위 구매 정보의 링크에서 실시간으로 확인하는 걸 추천합니다.</p>
+    <h3>몇 분이면 끝나나요?</h3><p>20~40분이면 충분히 끝납니다.</p><h3>작은 박스인가요?</h3><p>카드만 들어 있어 휴대하기 좋습니다.</p>
+  </section>
+  <section class="block">
+    <h2>포트 로얄이 들어 있는 추천 목록</h2>
+    <div class="hub-links"><a href="../list/beginner.html">입문자용 보드게임</a><a href="../list/card-game.html">카드게임</a><a href="../list/family.html">가족 보드게임</a><a href="../index.html#catalog">전체 카탈로그</a></div>
   </section>
 </main>
 <footer>
-  한 판 더 · <a href="../about.html">소개</a> · <a href="../privacy.html">개인정보처리방침</a> · <a href="../terms.html">이용약관</a> · <a href="../contact.html">문의</a>
+  한 판 더 · 보드게임을 인원·시간·난이도로 정리하는 카탈로그<br>
+  <a href="../about.html">소개</a> · <a href="../guides/index.html">가이드</a> · <a href="../tools/index.html">도구</a> · <a href="../privacy.html">개인정보처리방침</a> · <a href="../terms.html">이용약관</a> · <a href="../contact.html">문의</a> · <a href="#" data-consent-open>쿠키 설정</a>
 </footer>
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="쿠키 동의">
+  <div class="cb-text">이 사이트는 Google 애드센스 광고와 이용 통계를 위해 쿠키를 사용합니다. 동의하시면 맞춤형 광고가, 거부하시면 맞춤형이 아닌 광고만 표시됩니다. 자세한 내용은 <a href="../privacy.html">개인정보처리방침</a>에서 확인하세요.</div>
+  <div class="cb-btns"><button type="button" class="cb-deny" id="cookie-deny">거부</button><button type="button" class="cb-accept" id="cookie-accept">동의</button></div>
+</div>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>
