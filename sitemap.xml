@@ -2,707 +2,767 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/family.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/party.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/coop.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/heavy-euro.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/deckbuilding.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/abstract.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/card-game.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/list/war.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/2-player.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/beginner.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/short.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/list/large-group.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/compare.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/quiz.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/roadmap.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/my.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/tools/index.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/tools/score.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/tools/table.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/guides/index.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/guides/year-end-family.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/guides/couple-2p.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://boardgame-catalog-bice.vercel.app/guides/party-night.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/catan.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/carcassonne.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/ticket-to-ride.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/splendor.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/azul.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/dixit.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/codenames.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/bang.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/hanabi.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/pandemic.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/sky-team.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/the-crew-the-quest-for-planet-nine.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/just-one.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/the-mind.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/istanbul.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/sagrada.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/quoridor.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/santorini.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/onitama.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/hive.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/clank.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/dominion.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/terraforming-mars.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/brass-birmingham.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/ark-nova.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/great-western-trail.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/agricola.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/puerto-rico.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/gloomhaven.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/root.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/spirit-island.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/everdell.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/wingspan.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/concordia.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/viticulture.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/lords-of-waterdeep.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/small-world.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/kingdomino.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/patchwork.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/photosynthesis.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/terra-mystica.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/camel-up.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/king-of-tokyo.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/sushi-go.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/love-letter.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/coup.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/secret-hitler.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/munchkin.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/exploding-kittens.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/twilight-struggle.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/star-wars-rebellion.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/war-of-the-ring.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/blood-rage.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/kemet.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/inis.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/rising-sun.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/five-tribes.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/trajan.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/le-havre.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/tzolk-in-the-mayan-calendar.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/caverna.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/through-the-ages.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/food-chain-magnate.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/barrage.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/on-mars.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/gaia-project.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/underwater-cities.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/my-city.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/dorfromantik.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/heat-pedal-to-the-metal.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/micromacro-crime-city.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/mysterium.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/fantasy-realms.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/cockroach-poker.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/one-night-ultimate-werewolf.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/concept.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/saboteur.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/ingenious.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/legends-of-andor.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/dune-imperium.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/harry-potter-hogwarts-battle.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/the-lord-of-the-rings.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/the-quest-for-el-dorado.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/colt-express.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/bohnanza.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/port-royal.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/qwirkle.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/eldritch-horror.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/7-wonders-duel.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/lotr-journeys-in-middle-earth.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/stone-age.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/cartographers.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/paleo.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/telestrations.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/perudo.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/scythe.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/marvel-champions.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/cat-in-the-box.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/take-5.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/that-s-pretty-clever.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/cascadia.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/codenames-duet.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/karuba.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/rummikub.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/da-vinci-code.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/cluedo.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/monopoly.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/jenga.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/uno.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/halli-galli.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/kingdom-death-monster.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/nemesis.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/mansions-of-madness.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/betrayal-at-house-on-the-hill.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/forbidden-island.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/forbidden-desert.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/ghost-stories.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/robinson-crusoe.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/teotihuacan.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/anachrony.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/res-arcana.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/betrayal-legacy.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/arkham-horror-the-card-game.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/7-wonders.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/games/the-quacks-of-quedlinburg.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/about.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/contact.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/privacy.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://boardgame-catalog-bice.vercel.app/terms.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.2</priority>
   </url>
 </urlset>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>보드게임 점수 계산기 — 카탄·7 원더스·윙스팬 | 한 판 더</title>
+<meta name="description" content="카탄, 7 원더스, 윙스팬 점수를 항목별로 입력하면 자동으로 합산합니다. 7 원더스 과학 점수(기호 제곱과 세트 보너스)도 정확하게 계산해 드립니다.">
+<link rel="canonical" href="https://boardgame-catalog-bice.vercel.app/tools/score.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="한 판 더">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="보드게임 점수 계산기 — 카탄·7 원더스·윙스팬 | 한 판 더">
+<meta property="og:description" content="카탄, 7 원더스, 윙스팬 점수를 항목별로 입력하면 자동으로 합산합니다. 7 원더스 과학 점수(기호 제곱과 세트 보너스)도 정확하게 계산해 드립니다.">
+<meta property="og:url" content="https://boardgame-catalog-bice.vercel.app/tools/score.html">
+<meta property="og:image" content="https://boardgame-catalog-bice.vercel.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="보드게임 점수 계산기 — 카탄·7 원더스·윙스팬 | 한 판 더">
+<meta name="twitter:description" content="카탄, 7 원더스, 윙스팬 점수를 항목별로 입력하면 자동으로 합산합니다. 7 원더스 과학 점수(기호 제곱과 세트 보너스)도 정확하게 계산해 드립니다.">
+<meta name="twitter:image" content="https://boardgame-catalog-bice.vercel.app/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){var c=null;try{c=localStorage.getItem('hpdConsent');}catch(e){}
+var g=c==='granted'?'granted':'denied';
+gtag('consent','default',{ad_storage:g,ad_user_data:g,ad_personalization:g,analytics_storage:g,wait_for_update:500});
+if(g==='denied'){(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;}})();
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
+
+
+</head>
+<body><header>
+  <div class="header-inner">
+    <a class="logo" href="../index.html"><span class="logo-mark"></span>한 판 더</a>
+    <nav>
+      <a href="../index.html#catalog">카탈로그</a>
+      <a href="../index.html#picker">오늘 뭐 하지</a>
+      <a href="../tools/index.html">도구</a>
+      <a href="../my.html">내 컬렉션</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header><main class="wide">
+  <p class="breadcrumb"><a href="../index.html">홈</a> / <a href="index.html">도구</a> / 점수 계산기</p>
+  <div class="title-block"><h1 class="ko">보드게임 점수 계산기</h1><p class="updated">최종 수정: 2026-12-19</p></div>
+  <p class="hub-intro">게임이 끝나고 점수 계산에서 실수가 가장 많이 나옵니다. 게임을 고르고 참가자별로 항목을 입력하면 합계와 1등이 자동으로 표시됩니다. 참가자는 최대 7명까지 추가할 수 있습니다.</p>
+  <div class="tabs" id="tabs"><button type="button" data-t="catan" class="on">카탄</button><button type="button" data-t="sevenw">7 원더스</button><button type="button" data-t="wing">윙스팬</button></div>
+  <div class="panel">
+    <p id="rule" style="font-size:13.5px;line-height:1.8;color:var(--ink-soft);margin-top:0"></p>
+    <div style="overflow-x:auto"><table class="score-table" id="tbl"></table></div>
+    <div class="btn-row" style="margin-top:12px"><button type="button" class="btn ghost small" id="addp">참가자 추가</button><button type="button" class="btn ghost small" id="delp">참가자 빼기</button><button type="button" class="btn ghost small" id="clr">모두 지우기</button></div>
+    <div class="winner" id="win"></div>
+  </div>
+  <section class="block"><h2>점수 계산에서 자주 하는 실수</h2>
+  <p>카탄에서는 가장 긴 도로가 다른 사람에게 끊기면 점수가 넘어갈 수 있으니 마지막에 다시 확인하세요. 7 원더스는 과학 점수를 기호별로 따로 세지 않고 합쳐서 계산하는 실수가 많은데, 이 계산기는 제곱과 세트 보너스를 나눠 계산합니다. 윙스팬은 라운드 목표 점수를 4라운드 내내 기록해 두지 않으면 합산할 때 빠뜨리기 쉽습니다.</p></section>
+</main><script>
+(function(){
+  var CALC={"catan": {"name": "카탄", "rows": [["settle", "정착지 수", 1], ["city", "도시 수", 2], ["vp", "승점 발전 카드", 1], ["road", "가장 긴 도로 (0 또는 1)", 2], ["army", "가장 큰 기사단 (0 또는 1)", 2]], "rule": "정착지 1점, 도시 2점, 승점 카드 1점, 가장 긴 도로(5개 이상 연결)와 가장 큰 기사단(기사 3장 이상)은 각 2점입니다. 자기 차례에 10점이 되면 바로 승리합니다."}, "sevenw": {"name": "7 원더스", "rows": [["mil", "군사 (승리·패배 토큰 합)", 1], ["coin", "동전 개수 (3개당 1점)", 0], ["wonder", "불가사의 점수", 1], ["civ", "문화 건물 (파랑)", 1], ["com", "상업 건물 (노랑)", 1], ["guild", "길드 (보라)", 1], ["tab", "과학: 석판 기호 수", 0], ["cmp", "과학: 컴퍼스 기호 수", 0], ["gear", "과학: 톱니 기호 수", 0]], "rule": "동전은 3개당 1점입니다. 과학은 같은 기호 개수의 제곱을 기호마다 더하고, 세 기호가 한 세트 모일 때마다 7점을 더합니다. 예를 들어 석판 2, 컴퍼스 2, 톱니 1이면 4+4+1+7=16점입니다."}, "wing": {"name": "윙스팬", "rows": [["bird", "새 카드 점수", 1], ["bonus", "보너스 카드", 1], ["goal", "라운드 목표", 1], ["egg", "알 개수", 1], ["food", "카드 위 저장된 먹이", 1], ["tuck", "카드 밑에 넣은 카드", 1]], "rule": "새 카드에 적힌 깃털 점수, 보너스 카드, 라운드 목표 점수, 그리고 알·저장된 먹이·카드 밑에 넣은 카드는 하나당 1점입니다. 동점이면 남은 먹이 토큰이 많은 사람이 이깁니다."}};
+  var cur='catan', n=4, vals={};
+  function key(){return cur;}
+  function total(g,p){var v=(vals[g]||{})[p]||{},t=0;
+    CALC[g].rows.forEach(function(r){var x=+v[r[0]]||0; if(r[2]) t+=x*r[2];});
+    if(g==='sevenw'){t+=Math.floor((+v.coin||0)/3);var a=+v.tab||0,b=+v.cmp||0,c=+v.gear||0;t+=a*a+b*b+c*c+7*Math.min(a,b,c);}
+    return t;}
+  function draw(){
+    var C=CALC[cur];document.getElementById('rule').textContent=C.rule;
+    var v=vals[cur]=vals[cur]||{};
+    var h='<thead><tr><th>항목</th>';for(var p=0;p<n;p++){h+='<th><input type="text" data-name="'+p+'" placeholder="참가자 '+(p+1)+'" value="'+((v[p]&&v[p].name)||'')+'"></th>';}h+='</tr></thead><tbody>';
+    C.rows.forEach(function(r){h+='<tr><td>'+r[1]+'</td>';for(var p=0;p<n;p++){h+='<td><input type="number" min="0" inputmode="numeric" data-p="'+p+'" data-k="'+r[0]+'" value="'+((v[p]&&v[p][r[0]])||'')+'"></td>';}h+='</tr>';});
+    h+='</tbody><tfoot><tr><td>합계</td>';for(var p=0;p<n;p++){h+='<td id="t'+p+'">0</td>';}h+='</tr></tfoot>';
+    document.getElementById('tbl').innerHTML=h;sum();}
+  function sum(){var best=-1,who=[];for(var p=0;p<n;p++){var t=total(cur,p);document.getElementById('t'+p).textContent=t;if(t>best){best=t;who=[p];}else if(t===best)who.push(p);}
+    var v=vals[cur];var nm=function(p){return (v[p]&&v[p].name)||('참가자 '+(p+1));};
+    document.getElementById('win').textContent=best>0?('1등: '+who.map(nm).join(', ')+' · '+best+'점'+(cur==='catan'&&best>=10?' (10점 달성!)':'')):'';}
+  document.getElementById('tbl').addEventListener('input',function(e){var t=e.target,v=vals[cur];
+    if(t.dataset.name!==undefined){v[t.dataset.name]=v[t.dataset.name]||{};v[t.dataset.name].name=t.value;}
+    else if(t.dataset.p!==undefined){v[t.dataset.p]=v[t.dataset.p]||{};v[t.dataset.p][t.dataset.k]=t.value;}
+    sum();});
+  document.querySelectorAll('#tabs button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#tabs button').forEach(function(x){x.classList.remove('on');});b.classList.add('on');cur=b.dataset.t;draw();};});
+  document.getElementById('addp').onclick=function(){if(n<7){n++;draw();}};
+  document.getElementById('delp').onclick=function(){if(n>1){n--;draw();}};
+  document.getElementById('clr').onclick=function(){vals[cur]={};draw();};
+  draw();
+})();
+</script><footer>
+  한 판 더 · 보드게임을 인원·시간·난이도로 정리하는 카탈로그<br>
+  <a href="../about.html">소개</a> · <a href="../guides/index.html">가이드</a> · <a href="../tools/index.html">도구</a> · <a href="../privacy.html">개인정보처리방침</a> · <a href="../terms.html">이용약관</a> · <a href="../contact.html">문의</a> · <a href="#" data-consent-open>쿠키 설정</a>
+</footer>
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="쿠키 동의">
+  <div class="cb-text">이 사이트는 Google 애드센스 광고와 이용 통계를 위해 쿠키를 사용합니다. 동의하시면 맞춤형 광고가, 거부하시면 맞춤형이 아닌 광고만 표시됩니다. 자세한 내용은 <a href="../privacy.html">개인정보처리방침</a>에서 확인하세요.</div>
+  <div class="cb-btns"><button type="button" class="cb-deny" id="cookie-deny">거부</button><button type="button" class="cb-accept" id="cookie-accept">동의</button></div>
+</div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
